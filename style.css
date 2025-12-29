@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  
 
 body {
@@ -80,3 +81,87 @@ body {
 
 
 
+=======
+ 
+
+body {
+    background-color: #0f172a;
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 4px;
+    position: fixed;
+    width: 90%;
+    top: 0;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #2563eb;
+}
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.menu li a {
+    text-decoration: none;
+    color: white;
+}
+.btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding:12px 20px;
+    cursor: pointer;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px 50px;
+}
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #2563eb;
+}
+
+.hero-text p {
+    color: #cbd5f5;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-img img {
+    width: 450px;
+}
+
+
+
+
+
+
+
+>>>>>>> cf210e687bf81df2174549099c982d601dee70b9
